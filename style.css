@@ -1,0 +1,146 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #fff9f5;
+    color: #49333a;
+}
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 8%;
+    background: white;
+}
+
+header h2 {
+    color: #e8799c;
+}
+
+nav a {
+    text-decoration: none;
+    color: #49333a;
+    margin-left: 20px;
+}
+
+.hero {
+    min-height: 450px;
+    background: #f8dce6;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    padding: 70px 10%;
+}
+
+.hero h1 {
+    font-size: 45px;
+    margin-bottom: 20px;
+    color: #a84e70;
+}
+
+.hero p {
+    margin-bottom: 25px;
+}
+
+.btn {
+    display: inline-block;
+    width: fit-content;
+    background: #e8799c;
+    color: white;
+    padding: 13px 25px;
+    text-decoration: none;
+    border-radius: 25px;
+}
+
+section:not(.hero) {
+    padding: 70px 8%;
+    text-align: center;
+}
+
+section h2 {
+    margin-bottom: 25px;
+    color: #c45d83;
+}
+
+#about p {
+    max-width: 700px;
+    margin: auto;
+    line-height: 1.8;
+}
+
+.products {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.card {
+    background: white;
+    padding: 35px 20px;
+    width: 220px;
+    border-radius: 15px;
+    box-shadow: 0 4px 12px #00000010;
+}
+
+.card p {
+    margin-top: 15px;
+    color: #e8799c;
+}
+
+form {
+    max-width: 450px;
+    margin: auto;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+input, textarea {
+    padding: 14px;
+    border: 1px solid #e7c5d1;
+    border-radius: 8px;
+    font-size: 15px;
+}
+
+textarea {
+    min-height: 120px;
+}
+
+button {
+    padding: 14px;
+    background: #e8799c;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+footer {
+    background: #49333a;
+    color: white;
+    padding: 25px;
+    text-align: center;
+}
+
+@media (max-width: 600px) {
+    header {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    nav a {
+        margin: 0 5px;
+        font-size: 12px;
+    }
+
+    .hero h1 {
+        font-size: 32px;
+    }
+}
